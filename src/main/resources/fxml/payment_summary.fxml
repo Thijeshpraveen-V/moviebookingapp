@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+
+
+<VBox spacing="10" alignment="CENTER" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" stylesheets="@../styles/style.css" prefHeight="400" prefWidth="400"
+      styleClass="summary-container"
+      fx:controller="com.example.movieapp.controllers.PaymentSummaryController">
+    <Label text="Payment Summary" styleClass="heading" style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+    <HBox spacing="10" alignment="CENTER_LEFT" styleClass="summary-label">
+        <Label text="Username:"/>
+        <Label fx:id="usernameLabel" style="-fx-font-weight: bold;"/>
+    </HBox>
+    <HBox spacing="10" alignment="CENTER_LEFT" styleClass="summary-label">
+        <Label text="Theatre:"/>
+        <Label fx:id="theatreLabel" style="-fx-font-weight: bold;"/>
+    </HBox>
+    <HBox spacing="10" alignment="CENTER_LEFT" styleClass="summary-label">
+        <Label text="Movie:"/>
+        <Label fx:id="movieLabel" style="-fx-font-weight: bold;"/>
+    </HBox>
+    <HBox spacing="10" alignment="CENTER_LEFT" styleClass="summary-label">
+        <Label text="Seats:"/>
+        <Label fx:id="seatsLabel" style="-fx-font-weight: bold;"/>
+    </HBox>
+    <HBox spacing="10" alignment="CENTER_LEFT" styleClass="summary-label">
+        <Label text="Show Time:"/>
+        <Label fx:id="showTimeLabel" style="-fx-font-weight: bold;"/>
+    </HBox>
+    <HBox spacing="10" alignment="CENTER_LEFT" styleClass="summary-label">
+        <Label text="Amount:"/>
+        <Label fx:id="amountLabel" style="-fx-font-weight: bold;"/>
+    </HBox>
+    <Button text="Finish" styleClass="confirm-button" onAction="#handleFinish" prefWidth="150"/>
+</VBox>

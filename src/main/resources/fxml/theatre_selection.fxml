@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="20" alignment="CENTER" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.movieapp.controllers.TheatreSelectionController"
+      style="-fx-padding: 40; -fx-background-color: #ffffff;">
+
+    <Label fx:id="movieLabel" style="-fx-font-size: 22px; -fx-text-fill: #e1354e; -fx-font-weight: bold;"/>
+    <Label text="Select Theatre" style="-fx-font-size: 20px; -fx-text-fill: #e1354e;"/>
+
+    <ListView fx:id="theatreListView" maxHeight="200" maxWidth="300"/>
+
+    <HBox spacing="15">
+        <Button text="Next" onAction="#handleNext" prefWidth="100" style="-fx-background-color: #e1354e; -fx-text-fill: white;"/>
+        <Button fx:id="backButton" text="Back" prefWidth="100" onAction="#handleBack" styleClass="secondary-button" style="-fx-background-color: #e1354e" />
+        <Button text="Logout" onAction="#handleLogout" prefWidth="100" style="-fx-background-color: #e1354e; -fx-text-fill: white;"/>
+    </HBox>
+
+    <Label fx:id="messageLabel" style="-fx-text-fill: #e1354e;"/>
+</VBox>

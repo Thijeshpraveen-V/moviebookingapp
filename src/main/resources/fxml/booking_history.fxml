@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox spacing="20" alignment="CENTER" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" stylesheets="@/styles/style.css" styleClass="history-container" prefHeight="500" prefWidth="500"
+      fx:controller="com.example.movieapp.controllers.BookingHistoryController">
+    <Label text="Booking History" style="-fx-font-size: 20px; -fx-font-weight: bold;" styleClass="header-label"/>
+    <ListView fx:id="bookingListView"  maxHeight="450" maxWidth="700" styleClass="booking-list"/>
+    <Button fx:id="backButton" text="Back" prefWidth="100" onAction="#handleBack" styleClass="secondary-button" style="-fx-background-color: #e1354e" />
+</VBox>
+

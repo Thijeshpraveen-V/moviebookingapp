@@ -1,0 +1,281 @@
+[ {
+  "username" : "1",
+  "movie" : "Avengers: Endgame",
+  "theatre" : null,
+  "showtime" : null,
+  "seats" : [ "A4", "A5", "A6", "B6", "B5", "B4", "B3", "A3" ],
+  "totalAmount" : 1200.0,
+  "bookingDate" : null
+}, {
+  "username" : "1",
+  "movie" : "Avengers: Endgame",
+  "theatre" : null,
+  "showtime" : null,
+  "seats" : [ "A2", "A3", "A4", "A5", "A6", "A7" ],
+  "totalAmount" : 900.0,
+  "bookingDate" : null
+}, {
+  "username" : "1",
+  "movie" : "Interstellar",
+  "theatre" : null,
+  "showtime" : null,
+  "seats" : [ "A3" ],
+  "totalAmount" : 150.0,
+  "bookingDate" : null
+}, {
+  "username" : "1",
+  "movie" : "Titanic",
+  "theatre" : null,
+  "showtime" : null,
+  "seats" : [ "A2", "B3" ],
+  "totalAmount" : 300.0,
+  "bookingDate" : null
+}, {
+  "username" : "1",
+  "movie" : "Titanic",
+  "theatre" : null,
+  "showtime" : null,
+  "seats" : [ "A2", "B3", "A8" ],
+  "totalAmount" : 450.0,
+  "bookingDate" : null
+}, {
+  "username" : "1",
+  "movie" : "Titanic",
+  "theatre" : null,
+  "showtime" : null,
+  "seats" : [ "A2", "B3" ],
+  "totalAmount" : 300.0,
+  "bookingDate" : null
+}, {
+  "username" : "1",
+  "movie" : "Titanic",
+  "theatre" : null,
+  "showtime" : null,
+  "seats" : [ "A4", "A7", "B7" ],
+  "totalAmount" : 450.0,
+  "bookingDate" : null
+}, {
+  "username" : "1",
+  "movie" : "Avengers: Endgame",
+  "theatre" : null,
+  "showtime" : null,
+  "seats" : [ "A3", "B4", "C5" ],
+  "totalAmount" : 450.0,
+  "bookingDate" : null
+}, {
+  "username" : "1",
+  "movie" : "Avengers: Endgame",
+  "theatre" : null,
+  "showtime" : null,
+  "seats" : [ "A3", "B4", "C5" ],
+  "totalAmount" : 450.0,
+  "bookingDate" : null
+}, {
+  "username" : "1",
+  "movie" : "Avengers: Endgame",
+  "theatre" : null,
+  "showtime" : null,
+  "seats" : [ "A4", "B4", "B5" ],
+  "totalAmount" : 450.0,
+  "bookingDate" : null
+}, {
+  "username" : "1",
+  "movie" : "Titanic",
+  "theatre" : null,
+  "showtime" : null,
+  "seats" : [ "A3", "B4" ],
+  "totalAmount" : 300.0,
+  "bookingDate" : null
+}, {
+  "username" : "1",
+  "movie" : "Avengers: Endgame",
+  "theatre" : null,
+  "showtime" : null,
+  "seats" : [ "A3" ],
+  "totalAmount" : 150.0,
+  "bookingDate" : null
+}, {
+  "username" : "1",
+  "movie" : "Avengers: Endgame",
+  "theatre" : null,
+  "showtime" : null,
+  "seats" : [ "A3", "B4" ],
+  "totalAmount" : 300.0,
+  "bookingDate" : null
+}, {
+  "username" : "1",
+  "movie" : "Titanic",
+  "theatre" : null,
+  "showtime" : null,
+  "seats" : [ "A3", "B4", "D4" ],
+  "totalAmount" : 450.0,
+  "bookingDate" : null
+}, {
+  "username" : null,
+  "movie" : null,
+  "theatre" : null,
+  "showtime" : null,
+  "seats" : null,
+  "totalAmount" : 0.0,
+  "bookingDate" : null
+}, {
+  "username" : "1",
+  "movie" : "Avengers: Endgame",
+  "theatre" : null,
+  "showtime" : null,
+  "seats" : [ "A3" ],
+  "totalAmount" : 150.0,
+  "bookingDate" : null
+}, {
+  "username" : "1",
+  "movie" : "The Dark Knight",
+  "theatre" : null,
+  "showtime" : null,
+  "seats" : [ "A4", "B5", "C5", "D5" ],
+  "totalAmount" : 600.0,
+  "bookingDate" : null
+}, {
+  "username" : "1",
+  "movie" : "The Dark Knight",
+  "theatre" : null,
+  "showtime" : null,
+  "seats" : [ "A3", "A4" ],
+  "totalAmount" : 300.0,
+  "bookingDate" : null
+}, {
+  "username" : "1",
+  "movie" : "Interstellar",
+  "theatre" : null,
+  "showtime" : null,
+  "seats" : [ "A3", "A5", "A6" ],
+  "totalAmount" : 450.0,
+  "bookingDate" : null
+}, {
+  "username" : "1",
+  "movie" : "Avengers: Endgame",
+  "theatre" : "PVR Cinemas",
+  "showtime" : "7:30 PM",
+  "seats" : [ "A2", "A3", "A4" ],
+  "totalAmount" : 450.0,
+  "bookingDate" : null
+}, {
+  "username" : "1",
+  "movie" : "Avengers: Endgame",
+  "theatre" : "INOX",
+  "showtime" : "7:30 PM",
+  "seats" : [ "A4" ],
+  "totalAmount" : 150.0,
+  "bookingDate" : null
+}, {
+  "username" : "1",
+  "movie" : "Interstellar",
+  "theatre" : "Movietime Multiplex",
+  "showtime" : "7:30 PM",
+  "seats" : [ "A4" ],
+  "totalAmount" : 150.0,
+  "bookingDate" : null
+}, {
+  "username" : "1",
+  "movie" : "Avengers: Endgame",
+  "theatre" : "Cinepolis",
+  "showtime" : "7:30 PM",
+  "seats" : [ "A3" ],
+  "totalAmount" : 150.0,
+  "bookingDate" : null
+}, {
+  "username" : "1",
+  "movie" : "Lagaan",
+  "theatre" : "Urvashi Theatre",
+  "showtime" : "7:30 PM",
+  "seats" : [ "B3" ],
+  "totalAmount" : 150.0,
+  "bookingDate" : null
+}, {
+  "username" : "1",
+  "movie" : "Interstellar",
+  "theatre" : "Urvashi Theatre",
+  "showtime" : "7:30 PM",
+  "seats" : [ "A3", "A4", "A5", "A6" ],
+  "totalAmount" : 600.0,
+  "bookingDate" : null
+}, {
+  "username" : "1",
+  "movie" : "Avengers: Endgame",
+  "theatre" : "Plaza Theatre",
+  "showtime" : "7:30 PM",
+  "seats" : [ "A3", "A4", "A5", "A6" ],
+  "totalAmount" : 600.0,
+  "bookingDate" : null
+}, {
+  "username" : "1",
+  "movie" : "Interstellar",
+  "theatre" : "Sri Balaji Theatre",
+  "showtime" : "7:30 PM",
+  "seats" : [ "B3", "B4", "B6", "B5" ],
+  "totalAmount" : 600.0,
+  "bookingDate" : null
+}, {
+  "username" : "1",
+  "movie" : "KGF Chapter 1",
+  "theatre" : "Bhumika Theatre",
+  "showtime" : "7:30 PM",
+  "seats" : [ "B4", "B5" ],
+  "totalAmount" : 300.0,
+  "bookingDate" : null
+}, {
+  "username" : "1",
+  "movie" : "KGF Chapter 1",
+  "theatre" : "Bhumika Theatre",
+  "showtime" : "7:30 PM",
+  "seats" : [ "B4", "B5" ],
+  "totalAmount" : 300.0,
+  "bookingDate" : null
+}, {
+  "username" : "1",
+  "movie" : "KGF Chapter 1",
+  "theatre" : "Bhumika Theatre",
+  "showtime" : "7:30 PM",
+  "seats" : [ "B4", "B5" ],
+  "totalAmount" : 300.0,
+  "bookingDate" : null
+}, {
+  "username" : "1",
+  "movie" : "Avengers: Endgame",
+  "theatre" : "Nartaki Theatre",
+  "showtime" : "7:30 PM",
+  "seats" : [ "A3" ],
+  "totalAmount" : 150.0,
+  "bookingDate" : null
+}, {
+  "username" : "1",
+  "movie" : "Interstellar",
+  "theatre" : "Plaza Theatre",
+  "showtime" : "7:30 PM",
+  "seats" : [ "B4" ],
+  "totalAmount" : 150.0,
+  "bookingDate" : null
+}, {
+  "username" : "1",
+  "movie" : "Avengers: Endgame",
+  "theatre" : "Plaza Theatre",
+  "showtime" : "7:30 PM",
+  "seats" : [ "B3", "B5" ],
+  "totalAmount" : 300.0,
+  "bookingDate" : null
+}, {
+  "username" : "Tejas",
+  "movie" : "Interstellar",
+  "theatre" : "Bhumika Theatre",
+  "showtime" : "7:30 PM",
+  "seats" : [ "B4", "B5", "C4", "A5", "A4", "C5", "D4", "D5" ],
+  "totalAmount" : 1200.0,
+  "bookingDate" : null
+}, {
+  "username" : "Tejas",
+  "movie" : "KGF Chapter 2",
+  "theatre" : "Sri Balaji Theatre",
+  "showtime" : "7:30 PM",
+  "seats" : [ "A3" ],
+  "totalAmount" : 150.0,
+  "bookingDate" : null
+} ]

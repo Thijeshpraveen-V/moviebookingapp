@@ -1,0 +1,13 @@
+[ {
+  "username" : "testuser",
+  "password" : "testpass",
+  "emailOrPhone" : "test@example.com"
+}, {
+  "username" : "tejas",
+  "password" : "1234",
+  "emailOrPhone" : "8431715336"
+}, {
+  "username" : "1",
+  "password" : "1",
+  "emailOrPhone" : "1"
+} ]
